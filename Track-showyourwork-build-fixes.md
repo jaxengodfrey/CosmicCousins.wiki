@@ -19,4 +19,4 @@ The build workflow still failed, but that was because the workflow action `showy
 uses: showyourwork/showyourwork-action@295fa751a241b744a01e04db61b3586a3b9ac9c4
 ```
 
-Currently, the build still fails, but that's because I haven't updated the Zenodo sandbox with the most recent data files.
+I had to clear the action cache in order for the second change to work. Currently, the build still fails, but that's because I haven't updated the Zenodo sandbox with the most recent data files.
